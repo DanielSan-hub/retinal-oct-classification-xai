@@ -2,7 +2,7 @@
 
 ## Project
 
-Retinal OCT classification and explainability for a bachelor thesis:
+Retinal OCT classification and explainability pipeline to assist opthamologist in their work:
 
 > Deep Learning per la classificazione di patologie e anomalie in immagini OCT retiniche
 
