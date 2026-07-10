@@ -1,0 +1,25 @@
+# Primary execution target: Google Colab GPU runtime.
+# The notebook also installs selected packages in its setup cell.
+
+torch
+torchvision
+timm
+grad-cam
+albumentations==1.3.1
+albucore==0.0.20
+opencv-python-headless
+pytesseract
+scikit-learn
+matplotlib
+reportlab
+scikit-image
+segment-anything
+einops
+transformers>=4.42
+accelerate
+sentencepiece
+ipywidgets
+pillow
+pandas
+numpy
+scipy

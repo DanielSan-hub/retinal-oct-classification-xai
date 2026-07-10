@@ -1,0 +1,40 @@
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+
+# Raw/private data and generated manifests
+data/
+datasets/
+raw/
+outputs/
+out*/
+train.csv
+*.csv
+
+# Medical images should not be added to the public repository.
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tif
+*.tiff
+
+# Large/non-redistributable artifacts
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Local environment noise
+.env
+.venv/
+venv/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,16 @@
+name: Notebook integrity
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate-public-snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate public snapshot
+        run: python scripts/validate_public_snapshot.py
