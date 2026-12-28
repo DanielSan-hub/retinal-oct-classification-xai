@@ -52,17 +52,3 @@ This is a publication snapshot, not a packaged clinical system.
 5. Run preprocessing, fold creation, training, evaluation, and explainability cells.
 
 The notebook is intentionally not executable from this repository alone because the raw data and checkpoints are not redistributed.
-
-## Publication integrity check
-
-Run:
-
-```bash
-python scripts/validate_public_snapshot.py
-```
-
-The check verifies that the public notebook has no outputs, that known private-data markers and common secret formats are absent, that large model/dataset files are not present, and that the thesis PDF hash matches the reviewed artifact.
-
-## License status
-
-No license is added yet. The thesis code, medical-data constraints, and third-party model/data dependencies should be reviewed before selecting a redistribution license.
